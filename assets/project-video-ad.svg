@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="g1" cx="20%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#ff2e55" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="82%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g3" cx="55%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2e55"/>
+      <stop offset="50%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#07070c"/>
+  <rect width="1280" height="720" fill="url(#g1)"/>
+  <rect width="1280" height="720" fill="url(#g2)"/>
+  <rect width="1280" height="720" fill="url(#g3)"/>
+
+  <!-- Main Video Monitor Frame -->
+  <rect x="90" y="64" width="1100" height="410" rx="18" fill="rgba(16,16,24,0.86)" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+  <rect x="115" y="90" width="1050" height="330" rx="12" fill="#0b0b12" stroke="rgba(255,255,255,0.08)"/>
+
+  <!-- Cinematic Safe Guides -->
+  <rect x="155" y="122" width="970" height="266" fill="none" stroke="rgba(255,255,255,0.12)" stroke-dasharray="6 6"/>
+  <circle cx="170" cy="138" r="7" fill="#ff2e55"/>
+  <text x="188" y="143" fill="#e5e7eb" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2">REC • 4K 60FPS • COMMERCIAL CUT</text>
+  <text x="980" y="143" fill="#9ca3af" font-family="monospace" font-size="14">00:00:18:24</text>
+
+  <!-- Center Play Badge & Title -->
+  <text x="640" y="232" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="42" font-weight="800" letter-spacing="2">INSTITUTE AD CAMPAIGN</text>
+  <text x="640" y="268" text-anchor="middle" fill="#a78bfa" font-family="Arial, sans-serif" font-size="19" letter-spacing="4">CINEMATIC VIDEO EDITING &amp; STORYTELLING</text>
+  <circle cx="640" cy="326" r="30" fill="url(#accentGrad)" opacity="0.92"/>
+  <polygon points="633,314 633,338 654,326" fill="#ffffff"/>
+
+  <!-- Premiere / DaVinci Style Timeline -->
+  <rect x="90" y="494" width="1100" height="170" rx="16" fill="rgba(14,14,22,0.9)" stroke="rgba(255,255,255,0.14)" stroke-width="2"/>
+  <text x="122" y="528" fill="#9ca3af" font-family="monospace" font-size="13">V2  TITLES</text>
+  <text x="122" y="572" fill="#9ca3af" font-family="monospace" font-size="13">V1  FOOTAGE</text>
+  <text x="122" y="618" fill="#9ca3af" font-family="monospace" font-size="13">A1  SFX/BGM</text>
+
+  <rect x="240" y="508" width="210" height="30" rx="6" fill="#9333ea" opacity="0.85"/>
+  <rect x="464" y="508" width="320" height="30" rx="6" fill="#38bdf8" opacity="0.75"/>
+  <rect x="800" y="508" width="280" height="30" rx="6" fill="#ff2e55" opacity="0.8"/>
+
+  <rect x="240" y="552" width="290" height="32" rx="6" fill="#2563eb" opacity="0.85"/>
+  <rect x="542" y="552" width="240" height="32" rx="6" fill="#7c3aed" opacity="0.85"/>
+  <rect x="794" y="552" width="356" height="32" rx="6" fill="#e11d48" opacity="0.82"/>
+
+  <rect x="240" y="598" width="910" height="34" rx="6" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-opacity="0.5"/>
+  <!-- Audio Waveform -->
+  <path d="M255 615 Q280 598 305 615 T355 615 T405 615 T455 615 T505 615 T555 615 T605 615 T655 615 T705 615 T755 615 T805 615 T855 615 T905 615 T955 615 T1005 615 T1055 615 T1105 615" fill="none" stroke="#38bdf8" stroke-width="2.5"/>
+
+  <!-- Playhead -->
+  <line x1="640" y1="494" x2="640" y2="664" stroke="#ff2e55" stroke-width="3"/>
+  <polygon points="632,494 648,494 640,506" fill="#ff2e55"/>
+</svg>

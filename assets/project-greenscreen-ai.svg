@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <radialGradient id="ai1" cx="22%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ai2" cx="76%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#9333ea" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ai3" cx="68%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="#ff2e55" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="neonSplit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#ff2e55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#06060a"/>
+  <rect width="1280" height="720" fill="url(#ai1)"/>
+  <rect width="1280" height="720" fill="url(#ai2)"/>
+  <rect width="1280" height="720" fill="url(#ai3)"/>
+
+  <!-- Split Composite Viewport -->
+  <rect x="96" y="74" width="1088" height="572" rx="22" fill="rgba(15,15,24,0.85)" stroke="rgba(255,255,255,0.16)" stroke-width="2"/>
+
+  <!-- Left Half: Chroma Key Green Screen -->
+  <rect x="122" y="104" width="518" height="512" rx="14" fill="#0d3b26" stroke="rgba(16,185,129,0.45)"/>
+  <path d="M122 104 L640 616 M640 104 L122 616" stroke="rgba(16,185,129,0.15)" stroke-width="2"/>
+  <rect x="148" y="130" width="220" height="34" rx="8" fill="rgba(0,0,0,0.65)" stroke="#10b981"/>
+  <text x="166" y="152" fill="#34d399" font-family="monospace" font-size="14" font-weight="700">RAW CHROMA KEY PLATE</text>
+  <!-- Silhouette Talent -->
+  <circle cx="480" cy="300" r="64" fill="#071f14" stroke="#34d399" stroke-width="2"/>
+  <path d="M360 540 C360 420 600 420 600 540 Z" fill="#071f14" stroke="#34d399" stroke-width="2"/>
+
+  <!-- Right Half: Final AI & VFX Scene -->
+  <rect x="640" y="104" width="518" height="512" rx="14" fill="#0e091b" stroke="rgba(168,85,247,0.45)"/>
+  <circle cx="910" cy="320" r="170" fill="none" stroke="url(#neonSplit)" stroke-width="3" opacity="0.7"/>
+  <circle cx="910" cy="320" r="120" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 8"/>
+  <rect x="890" y="130" width="242" height="34" rx="8" fill="rgba(0,0,0,0.65)" stroke="#a855f7"/>
+  <text x="908" y="152" fill="#e9d5ff" font-family="monospace" font-size="14" font-weight="700">AI + VFX FINAL GRADE</text>
+
+  <!-- Stylized AI Neural Cards -->
+  <rect x="680" y="455" width="440" height="130" rx="14" fill="rgba(10,10,18,0.82)" stroke="rgba(255,255,255,0.18)"/>
+  <text x="708" y="495" fill="#ffffff" font-family="Arial, sans-serif" font-size="22" font-weight="700">AI PROMO + GREEN SCREEN VFX</text>
+  <text x="708" y="528" fill="#38bdf8" font-family="Arial, sans-serif" font-size="15">Chroma Extraction • Virtual Lighting • AI Video Scenes</text>
+  <rect x="708" y="546" width="240" height="8" rx="4" fill="url(#neonSplit)"/>
+
+  <!-- Center Divider Line -->
+  <line x1="640" y1="88" x2="640" y2="632" stroke="url(#neonSplit)" stroke-width="4"/>
+  <circle cx="640" cy="360" r="24" fill="#09090f" stroke="#ffffff" stroke-width="2"/>
+  <text x="640" y="366" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="700">⇄</text>
+</svg>
