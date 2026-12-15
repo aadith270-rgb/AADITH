@@ -83,9 +83,11 @@ body {
   0% {
     transform: translate3d(0, 0, 0) scale(1);
   }
+
   50% {
     transform: translate3d(40px, -35px, 0) scale(1.08);
   }
+
   100% {
     transform: translate3d(-30px, 45px, 0) scale(0.95);
   }
@@ -325,9 +327,17 @@ nav {
 }
 
 @keyframes pulseRing {
-  0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
-  70% { box-shadow: 0 0 0 9px rgba(34, 197, 94, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+  0% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
+  }
+
+  70% {
+    box-shadow: 0 0 0 9px rgba(34, 197, 94, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
+  }
 }
 
 .hero-kicker {
@@ -408,7 +418,7 @@ nav {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center center;
 }
 
 .portrait-rim-glow {
@@ -473,9 +483,11 @@ nav {
 .skill-card[data-accent="red"]::after {
   background: linear-gradient(90deg, var(--accent-red), transparent);
 }
+
 .skill-card[data-accent="blue"]::after {
   background: linear-gradient(90deg, var(--accent-blue), transparent);
 }
+
 .skill-card[data-accent="purple"]::after {
   background: linear-gradient(90deg, var(--accent-purple), transparent);
 }
@@ -497,10 +509,12 @@ nav {
   color: #fb7185;
   box-shadow: 0 0 20px rgba(255, 46, 85, 0.22);
 }
+
 .skill-card[data-accent="blue"] .skill-icon-box {
   color: #38bdf8;
   box-shadow: 0 0 20px rgba(56, 189, 248, 0.22);
 }
+
 .skill-card[data-accent="purple"] .skill-icon-box {
   color: #c084fc;
   box-shadow: 0 0 20px rgba(147, 51, 234, 0.25);
@@ -579,7 +593,7 @@ nav {
   color: #cbd5e1;
 }
 
-.edu-list li + li {
+.edu-list li+li {
   margin-top: 0.45rem;
 }
 
@@ -750,10 +764,12 @@ nav {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
   .orb,
   .pulse-dot {
     animation: none;
   }
+
   .reveal {
     opacity: 1;
     transform: none;
